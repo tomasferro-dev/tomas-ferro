@@ -17,10 +17,10 @@ El espacio ya está en `/es/projects/roomly`.
 Los videos de SafeTicket, Ronda y Arenas son opcionales: mismo mecanismo.
 
 ## 3. Publicar
-- [x] Publicado el 04/12/2026 en **https://tomas-ferro.vercel.app** (proyecto `tomas-ferro` en Vercel, subido con `vercel deploy --prod`). Para actualizarlo: correr ese comando en esta carpeta.
-- [ ] Opcional: subir el código a GitHub y conectarlo a Vercel para que cada push publique solo.
+- [x] Publicado el 04/12/2026 en **https://tomas-ferro.vercel.app** (proyecto `tomas-ferro` en Vercel).
+- [x] Código en https://github.com/tomasferro-dev/tomas-ferro, conectado a Vercel: cada push a `main` publica solo.
 - [ ] Opcional: dominio propio. Si se agrega, configurar `NEXT_PUBLIC_SITE_URL` con la URL nueva.
-- [ ] Agregar la URL del portfolio al CV y regenerarlo.
+- [x] URL del portfolio agregada al CV (ES/EN, con y sin teléfono).
 
 ## 4. Muro de firmas (se activa solo)
 - [ ] Crear la base en Neon y una OAuth App en GitHub (Google es opcional).
